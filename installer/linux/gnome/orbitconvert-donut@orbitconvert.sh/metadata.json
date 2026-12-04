@@ -1,5 +1,5 @@
 {
-  "uuid": "orbitconvert-donut@https://github.com/Jayant8-crypto/Donuts-Converter/releases",
+  "uuid": "orbitconvert-donut@orbitconvert.sh",
   "name": "OrbitConvert donut at the cursor",
   "description": "Enables OrbitConvert drag gestures on GNOME Wayland without input-device permissions, and places its conversion menu at the pointer.",
   "version": 2,
