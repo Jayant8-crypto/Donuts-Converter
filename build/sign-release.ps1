@@ -11,15 +11,15 @@
   2. checks out the tag in a worktree and runs its build-installer.ps1 with -CertificateThumbprint, which signs the
      unsigned programs and the Setup program, packs Setup.exe, signs it, zips the portable copy and writes the
      SHA-256 sums;
-  3. installs the signed Setup into a sandbox (nothing on the PC is touched) and checks that Filee.exe and
+  3. installs the signed Setup into a sandbox (nothing on the PC is touched) and checks that OrbitConvert.exe and
      uninstall.exe come out signed, then uninstalls it;
-  4. uploads Filee-<version>-win-Setup.exe, the portable zip and Filee-<version>-SHA256SUMS.txt to the draft;
-  5. copies the same three files to the download mirror, Cloudflare R2 behind https://dl.filee.sh/<version>/, and
+  4. uploads OrbitConvert-<version>-win-Setup.exe, the portable zip and OrbitConvert-<version>-SHA256SUMS.txt to the draft;
+  5. copies the same three files to the download mirror, Cloudflare R2 behind https://dl.https://github.com/Jayant8-crypto/Donuts-Converter/releases/<version>/, and
      checks that each one is served there as is (no redirect, the same size). The Microsoft Store takes Setup.exe
      from that address, because GitHub's download links redirect;
   6. with -Publish, publishes the release.
 
-  Needs gh (signed in), git, the .NET SDK, and Node.js with Wrangler signed in to Filee's Cloudflare account
+  Needs gh (signed in), git, the .NET SDK, and Node.js with Wrangler signed in to OrbitConvert's Cloudflare account
   (npx wrangler login, once) unless -NoMirror. Output: build/.cache/release-<version>/out.
 
 .EXAMPLE
@@ -30,16 +30,16 @@
 param(
     [Parameter(Mandatory)]
     [string]$Version,
-    # Defaults to $env:FILEE_SIGNING_CERT (see sign-windows.ps1).
-    [string]$CertificateThumbprint = $env:FILEE_SIGNING_CERT,
+    # Defaults to $env:ORBITCONVERT_SIGNING_CERT (see sign-windows.ps1).
+    [string]$CertificateThumbprint = $env:ORBITCONVERT_SIGNING_CERT,
     [switch]$Publish,
-    # Skips the copy to the download mirror (dl.filee.sh).
+    # Skips the copy to the download mirror (dl.https://github.com/Jayant8-crypto/Donuts-Converter/releases).
     [switch]$NoMirror
 )
 
 $ErrorActionPreference = 'Stop'
 if (-not $IsWindows) { throw 'Windows releases are signed on Windows.' }
-if (-not $CertificateThumbprint) { throw 'Pass -CertificateThumbprint or set FILEE_SIGNING_CERT.' }
+if (-not $CertificateThumbprint) { throw 'Pass -CertificateThumbprint or set ORBITCONVERT_SIGNING_CERT.' }
 $root = (Resolve-Path (Join-Path $PSScriptRoot '..')).Path
 $Version = $Version.TrimStart('v')
 $tag = "v$Version"
@@ -70,15 +70,15 @@ Invoke-Checked 'git worktree add' { git -C $root worktree add --detach $source $
 try {
     $out = Join-Path $work 'out'
     & (Join-Path $source 'build\build-installer.ps1') -Version $Version -Portable -OutputDir $out `
-        -PublishDir (Join-Path $work 'unsigned\app') -SetupProgram (Join-Path $work 'unsigned\Filee.Setup.exe') `
+        -PublishDir (Join-Path $work 'unsigned\app') -SetupProgram (Join-Path $work 'unsigned\OrbitConvert.Setup.exe') `
         -CertificateThumbprint $CertificateThumbprint
 }
 finally {
     git -C $root worktree remove --force $source
 }
 
-$setup = Join-Path $out "Filee-$Version-win-Setup.exe"
-$files = @($setup, (Join-Path $out "Filee-$Version-win-Portable.zip"), (Join-Path $out "Filee-$Version-SHA256SUMS.txt"))
+$setup = Join-Path $out "OrbitConvert-$Version-win-Setup.exe"
+$files = @($setup, (Join-Path $out "OrbitConvert-$Version-win-Portable.zip"), (Join-Path $out "OrbitConvert-$Version-SHA256SUMS.txt"))
 foreach ($file in $files) { if (-not (Test-Path $file)) { throw "$file was not written." } }
 
 # The signed Setup still finds its payload, and what it installs is signed, the uninstaller too.
@@ -89,8 +89,8 @@ function Invoke-Setup([string]$exe) {
 }
 Write-Host 'install the signed Setup into a sandbox'
 Invoke-Setup $setup
-$installed = Join-Path $sandbox 'Program Files\Filee'
-foreach ($file in 'Filee.exe', 'filee-cli.exe', 'uninstall.exe', 'engines\rhwp\rhwp.exe') {
+$installed = Join-Path $sandbox 'Program Files\OrbitConvert'
+foreach ($file in 'OrbitConvert.exe', 'orbitconvert-cli.exe', 'uninstall.exe', 'engines\rhwp\rhwp.exe') {
     $signature = Get-AuthenticodeSignature (Join-Path $installed $file)
     if ($signature.Status -ne 'Valid') { throw "$file is not signed after installing ($($signature.Status))." }
 }
@@ -100,10 +100,10 @@ Remove-Item $sandbox -Recurse -Force -ErrorAction SilentlyContinue
 Write-Host "upload to the draft of $tag"
 Invoke-Checked 'gh release upload' { gh release upload $tag @files --clobber }
 
-# The download mirror: R2 bucket filee-downloads, served at dl.filee.sh. Wrangler is pinned like the engines.
+# The download mirror: R2 bucket orbitconvert-downloads, served at dl.https://github.com/Jayant8-crypto/Donuts-Converter/releases. Wrangler is pinned like the engines.
 if (-not $NoMirror) {
-    $bucket = 'filee-downloads'
-    $mirror = "https://dl.filee.sh/$Version"
+    $bucket = 'orbitconvert-downloads'
+    $mirror = "https://dl.https://github.com/Jayant8-crypto/Donuts-Converter/releases/$Version"
     $types = @{ '.exe' = 'application/vnd.microsoft.portable-executable'; '.zip' = 'application/zip'; '.txt' = 'text/plain; charset=utf-8' }
     foreach ($file in $files) {
         $name = Split-Path $file -Leaf

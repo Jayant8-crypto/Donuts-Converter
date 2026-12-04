@@ -1,2 +1,2 @@
-/* Finder's right-click menu: the title of Filee's service (NSServices in Info.plist). */
+/* Finder's right-click menu: the title of OrbitConvert's service (NSServices in Info.plist). */
 "Convert with OrbitConvert" = "OrbitConvert로 변환";

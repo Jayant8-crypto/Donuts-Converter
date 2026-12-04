@@ -1,0 +1,26 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/OrbitConvert.Core/OrbitConvert.Core.csproj" />
+    <Project Path="src/OrbitConvert.Engines/OrbitConvert.Engines.csproj" />
+    <Project Path="src/OrbitConvert.Platform.Windows/OrbitConvert.Platform.Windows.csproj" />
+    <Project Path="src/OrbitConvert.Platform.Linux/OrbitConvert.Platform.Linux.csproj" />
+    <Project Path="src/OrbitConvert.Platform.MacOS/OrbitConvert.Platform.MacOS.csproj" />
+    <Project Path="src/OrbitConvert.App/OrbitConvert.App.csproj" />
+    <Project Path="src/OrbitConvert.Cli/OrbitConvert.Cli.csproj" />
+    <Project Path="src/OrbitConvert.Setup/OrbitConvert.Setup.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/OrbitConvert.Core.Tests/OrbitConvert.Core.Tests.csproj" />
+    <Project Path="tests/OrbitConvert.Engines.Tests/OrbitConvert.Engines.Tests.csproj" />
+    <Project Path="tests/OrbitConvert.App.Tests/OrbitConvert.App.Tests.csproj" />
+    <Project Path="tests/OrbitConvert.Cli.Tests/OrbitConvert.Cli.Tests.csproj" />
+    <Project Path="tests/OrbitConvert.Platform.Tests/OrbitConvert.Platform.Tests.csproj" />
+    <Project Path="tests/OrbitConvert.Setup.Tests/OrbitConvert.Setup.Tests.csproj" />
+  </Folder>
+  <Folder Name="/Solution Items/">
+    <File Path="Directory.Build.props" />
+    <File Path="Directory.Packages.props" />
+    <File Path="global.json" />
+    <File Path=".editorconfig" />
+  </Folder>
+</Solution>

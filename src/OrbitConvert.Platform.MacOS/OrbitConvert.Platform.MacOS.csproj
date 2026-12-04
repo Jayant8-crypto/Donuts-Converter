@@ -1,0 +1,9 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <RootNamespace>OrbitConvert.Platform.MacOS</RootNamespace>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\OrbitConvert.Core\OrbitConvert.Core.csproj" />
+    <InternalsVisibleTo Include="OrbitConvert.Platform.Tests" />
+  </ItemGroup>
+</Project>

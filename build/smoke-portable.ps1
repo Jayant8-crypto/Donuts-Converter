@@ -3,13 +3,13 @@
 # the X11 input hook back end (libuiohook-xrecord.so) to prove its libraries and glibc requirement resolve.
 # Used by .github/workflows/portable.yml on the build machine and on the oldest supported Ubuntu.
 #
-# In GitHub Actions it sets FILEE_SMOKE_APP (the desktop app, for build/smoke-launch-app.py) and FILEE_SMOKE_PACKAGE
+# In GitHub Actions it sets ORBITCONVERT_SMOKE_APP (the desktop app, for build/smoke-launch-app.py) and ORBITCONVERT_SMOKE_PACKAGE
 # (the unpacked package folder).
 [CmdletBinding()]
 param(
     [Parameter(Mandatory)][ValidateSet('linux-x64', 'linux-arm64', 'osx-x64', 'osx-arm64')][string]$Runtime,
     [string]$Packages = (Join-Path $PSScriptRoot '../Releases'),
-    [string]$WorkDir = (Join-Path ($env:RUNNER_TEMP ?? [IO.Path]::GetTempPath()) 'filee-smoke')
+    [string]$WorkDir = (Join-Path ($env:RUNNER_TEMP ?? [IO.Path]::GetTempPath()) 'orbitconvert-smoke')
 )
 
 $ErrorActionPreference = 'Stop'
@@ -32,10 +32,10 @@ $smoke = (Resolve-Path -LiteralPath $WorkDir).Path
 Invoke-Checked 'Archive extraction' { tar -xzf $archive.FullName -C $smoke }
 $package = Join-Path $smoke ($archive.Name.Replace('.tar.gz', ''))
 if ($IsMacOS) {
-    Invoke-Checked 'Extracted app signature' { codesign --verify --deep --strict (Join-Path $package 'Filee.app') }
+    Invoke-Checked 'Extracted app signature' { codesign --verify --deep --strict (Join-Path $package 'OrbitConvert.app') }
 }
-$bin = if ($IsMacOS) { Join-Path $package 'Filee.app/Contents/MacOS' } else { $package }
-$cli = Join-Path $bin 'filee-cli'
+$bin = if ($IsMacOS) { Join-Path $package 'OrbitConvert.app/Contents/MacOS' } else { $package }
+$cli = Join-Path $bin 'orbitconvert-cli'
 
 Invoke-Checked 'CLI start' { & $cli version }
 Invoke-Checked 'rhwp start' { & (Join-Path $bin 'engines/rhwp/rhwp') --version }
@@ -55,7 +55,7 @@ function Convert-Smoke([string]$source, [string]$target) {
 }
 
 $inputFile = Join-Path $smoke 'sample.txt'
-'Filee 한글 conversion smoke test' | Set-Content -LiteralPath $inputFile -Encoding utf8NoBOM
+'OrbitConvert 한글 conversion smoke test' | Set-Content -LiteralPath $inputFile -Encoding utf8NoBOM
 $hwpx = Convert-Smoke $inputFile 'hwpx'
 # HWPX -> HWP and HWP -> PDF are rhwp's routes: they run the bundled rhwp from the package.
 $hwp = Convert-Smoke $hwpx 'hwp'
@@ -73,7 +73,7 @@ if ($IsLinux) {
 }
 
 if ($env:GITHUB_ENV) {
-    "FILEE_SMOKE_APP=$(Join-Path $bin 'Filee')" >> $env:GITHUB_ENV
-    "FILEE_SMOKE_PACKAGE=$package" >> $env:GITHUB_ENV
+    "ORBITCONVERT_SMOKE_APP=$(Join-Path $bin 'OrbitConvert')" >> $env:GITHUB_ENV
+    "ORBITCONVERT_SMOKE_PACKAGE=$package" >> $env:GITHUB_ENV
 }
 Write-Host "Package checks passed: $package"

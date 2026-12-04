@@ -1,4 +1,4 @@
-// Generates src/Filee.App/Assets/Icons/filee.ico and filee.png (the donut logo).
+// Generates src/OrbitConvert.App/Assets/Icons/orbitconvert.ico and orbitconvert.png (the donut logo).
 // Run from the repository root:  dotnet run build/tools/make-icon.cs
 #:package Magick.NET-Q8-AnyCPU
 
@@ -37,15 +37,15 @@ svg.Append($"<path fill='#3C3489' d='M{F(C - 34)} {F(C - 44)} h44 l24 24 v64 h-6
 svg.Append($"<path fill='#AFA9EC' d='M{F(C + 10)} {F(C - 44)} v24 h24 z'/>");
 svg.Append("</svg>");
 
-var outDir = Path.Combine("src", "Filee.App", "Assets", "Icons");
+var outDir = Path.Combine("src", "OrbitConvert.App", "Assets", "Icons");
 Directory.CreateDirectory(outDir);
-File.WriteAllText(Path.Combine(outDir, "filee.svg"), svg.ToString());
+File.WriteAllText(Path.Combine(outDir, "orbitconvert.svg"), svg.ToString());
 
 var settings = new MagickReadSettings { BackgroundColor = MagickColors.Transparent, Format = MagickFormat.Svg };
 using var master = new MagickImage(Encoding.UTF8.GetBytes(svg.ToString()), settings);
-master.Write(Path.Combine(outDir, "filee.png"), MagickFormat.Png);
+master.Write(Path.Combine(outDir, "orbitconvert.png"), MagickFormat.Png);
 
 // One image + "auto-resize" makes ImageMagick embed every size into a single .ico file.
 master.Settings.SetDefine(MagickFormat.Icon, "auto-resize", "256,64,48,32,24,16");
-master.Write(Path.Combine(outDir, "filee.ico"), MagickFormat.Icon);
+master.Write(Path.Combine(outDir, "orbitconvert.ico"), MagickFormat.Icon);
 Console.WriteLine($"Icons written to {outDir}");

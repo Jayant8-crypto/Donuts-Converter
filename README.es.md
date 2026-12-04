@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://filee.sh/es/"><img src="docs/media/banner-en.jpg" alt="Filee: Arrastra. Suelta. Convertido." width="100%"></a>
+  <a href="https://github.com/Jayant8-crypto/Donuts-Converter/releases/es/"><img src="docs/media/banner-en.jpg" alt="OrbitConvert: Arrastra. Suelta. Convertido." width="100%"></a>
 </p>
 
 <p align="center">
@@ -8,18 +8,18 @@
 </p>
 
 <p align="center">
-  <a href="https://filee.sh/es/"><b>Sitio web</b></a> ·
-  <a href="https://github.com/KnifeLemon/Filee/releases/latest"><b>Descargar</b></a> ·
-  <a href="https://www.linkedin.com/company/filee-sh/"><b>LinkedIn</b></a> ·
+  <a href="https://github.com/Jayant8-crypto/Donuts-Converter/releases/es/"><b>Sitio web</b></a> ·
+  <a href="https://github.com/Jayant8-crypto/Donuts-Converter/releases/latest"><b>Descargar</b></a> ·
+  <a href="https://www.linkedin.com/company/orbitconvert-sh/"><b>LinkedIn</b></a> ·
   <a href="#instalación">Instalación</a> ·
   <a href="#línea-de-comandos">Línea de comandos</a> ·
   <a href="#desarrollo">Desarrollo</a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/KnifeLemon/Filee/actions/workflows/ci.yml"><img src="https://github.com/KnifeLemon/Filee/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
-  <a href="https://github.com/KnifeLemon/Filee/releases/latest"><img src="https://img.shields.io/github/v/release/KnifeLemon/Filee?color=7F77DD&label=release" alt="Última versión"></a>
-  <a href="https://github.com/KnifeLemon/Filee/releases"><img src="https://img.shields.io/github/downloads/KnifeLemon/Filee/total?color=1D9E75" alt="Descargas"></a>
+  <a href="https://github.com/Jayant8-crypto/Donuts-Converter/actions/workflows/ci.yml"><img src="https://github.com/Jayant8-crypto/Donuts-Converter/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
+  <a href="https://github.com/Jayant8-crypto/Donuts-Converter/releases/latest"><img src="https://img.shields.io/github/v/release/Jayant8-crypto/OrbitConvert?color=7F77DD&label=release" alt="Última versión"></a>
+  <a href="https://github.com/Jayant8-crypto/Donuts-Converter/releases"><img src="https://img.shields.io/github/downloads/Jayant8-crypto/OrbitConvert/total?color=1D9E75" alt="Descargas"></a>
   <img src="https://img.shields.io/badge/Windows-10%20%7C%2011-3C3489" alt="Windows 10 | 11">
   <img src="https://img.shields.io/badge/Linux-x64%20%7C%20ARM64-3C3489" alt="Linux x64 | ARM64">
   <img src="https://img.shields.io/badge/macOS-preview-534AB7" alt="macOS en versión preliminar">
@@ -27,8 +27,8 @@
 </p>
 
 <p align="center">
-  <a href="https://trendshift.io/repositories/276987"><img src="https://trendshift.io/api/badge/trendshift/repositories/276987/weekly?language=C%23&v=2" alt="Filee: #1 C# repository of the week on Trendshift" width="250" height="55"></a>
-  <a href="https://trendshift.io/repositories/276987"><img src="https://trendshift.io/api/badge/trendshift/repositories/276987/daily?language=C%23&v=2" alt="Filee: #1 C# repository of the day on Trendshift" width="250" height="55"></a>
+  <a href="https://trendshift.io/repositories/276987"><img src="https://trendshift.io/api/badge/trendshift/repositories/276987/weekly?language=C%23&v=2" alt="OrbitConvert: #1 C# repository of the week on Trendshift" width="250" height="55"></a>
+  <a href="https://trendshift.io/repositories/276987"><img src="https://trendshift.io/api/badge/trendshift/repositories/276987/daily?language=C%23&v=2" alt="OrbitConvert: #1 C# repository of the day on Trendshift" width="250" height="55"></a>
 </p>
 
 <p align="center">
@@ -62,7 +62,7 @@
     <td width="33%" valign="top">
       <b>Todo se queda en tu equipo</b><br>
       No se sube nada.
-      Filee funciona sin conexión y guarda el resultado junto al original.
+      OrbitConvert funciona sin conexión y guarda el resultado junto al original.
     </td>
   </tr>
 </table>
@@ -70,42 +70,42 @@
 ## Míralo en acción
 
 <p align="center">
-  <a href="https://filee.sh/es/"><img src="docs/media/demo-en.webp" alt="Se arrastra trip.jpg con Ctrl pulsado: junto al cursor se abre un menú circular de formatos, el archivo se suelta sobre PNG, un anillo de progreso se completa y aparece trip.png" width="820"></a><br>
-  <sub>Mira el vídeo de 27 segundos y prueba la demo interactiva en <a href="https://filee.sh/es/">filee.sh</a></sub>
+  <a href="https://github.com/Jayant8-crypto/Donuts-Converter/releases/es/"><img src="docs/media/demo-en.webp" alt="Se arrastra trip.jpg con Ctrl pulsado: junto al cursor se abre un menú circular de formatos, el archivo se suelta sobre PNG, un anillo de progreso se completa y aparece trip.png" width="820"></a><br>
+  <sub>Mira el vídeo de 27 segundos y prueba la demo interactiva en <a href="https://github.com/Jayant8-crypto/Donuts-Converter/releases/es/">https://github.com/Jayant8-crypto/Donuts-Converter/releases</a></sub>
 </p>
 
 ## Instalación
 
-Descárgalo desde [Releases](https://github.com/KnifeLemon/Filee/releases/latest).
+Descárgalo desde [Releases](https://github.com/Jayant8-crypto/Donuts-Converter/releases/latest).
 
-- **Windows 10/11**: ejecuta `Filee-<version>-win-Setup.exe`, o descomprime `win-Portable.zip` y ejecuta `Filee.exe`.
-  - El instalador es el propio de Filee, está en los idiomas de Filee y no necesita nada más en el equipo.
-  - Puede añadir el menú del Explorador, el inicio al iniciar sesión, el comando `filee` y motores opcionales.
+- **Windows 10/11**: ejecuta `OrbitConvert-<version>-win-Setup.exe`, o descomprime `win-Portable.zip` y ejecuta `OrbitConvert.exe`.
+  - El instalador es el propio de OrbitConvert, está en los idiomas de OrbitConvert y no necesita nada más en el equipo.
+  - Puede añadir el menú del Explorador, el inicio al iniciar sesión, el comando `orbitconvert` y motores opcionales.
   - Las instalaciones silenciosas aceptan las opciones de Inno Setup (`/VERYSILENT /SUPPRESSMSGBOXES`).
 - **macOS 13+** (versión preliminar): descomprime el paquete `osx-arm64` u `osx-x64` y ejecuta `./install.sh`.
-  - O abre el `.dmg` y arrastra Filee a Aplicaciones (el comando `filee` solo lo añade `install.sh`).
+  - O abre el `.dmg` y arrastra OrbitConvert a Aplicaciones (el comando `orbitconvert` solo lo añade `install.sh`).
   - Aún no está notarizado, así que la primera vez tendrás que permitir que se abra en Ajustes del Sistema → Privacidad y seguridad → **Abrir igualmente**.
 - **Linux x64/ARM64** (Ubuntu 22.04+): descomprime el paquete y ejecuta `./install.sh` (no necesita root, sí Python 3).
   - Los gestos de arrastre necesitan X11.
     En Wayland, usa la zona de suelta y el menú contextual del gestor de archivos.
 
-Filee avisa de las versiones nuevas en su menú y se actualiza solo, sin tocar tus ajustes ni tus motores.
+OrbitConvert avisa de las versiones nuevas en su menú y se actualiza solo, sin tocar tus ajustes ni tus motores.
 Tras una actualización, unas pocas diapositivas muestran las novedades.
 
-**Windows: ¿Filee no se abre (sin ventana ni error)?**
+**Windows: ¿OrbitConvert no se abre (sin ventana ni error)?**
 Ocurre en Windows 10 que lleva mucho tiempo sin actualizarse, en un equipo cuyo procesador admite la protección de pila aplicada por hardware (CET).
-Windows activa esa protección, pero le falta una parte que .NET necesita, así que Filee y el instalador se cierran al instante.
+Windows activa esa protección, pero le falta una parte que .NET necesita, así que OrbitConvert y el instalador se cierran al instante.
 
 - **Recomendado:** instala las actualizaciones de Windows disponibles (la última actualización acumulativa).
-- **Si no puedes actualizar:** desactivar la protección solo para Filee suele funcionar.
+- **Si no puedes actualizar:** desactivar la protección solo para OrbitConvert suele funcionar.
   Ejecuta esto en PowerShell como administrador:
 
 ```powershell
-Set-ProcessMitigation -Name Filee.exe -Disable UserShadowStack
-Set-ProcessMitigation -Name filee-cli.exe -Disable UserShadowStack
+Set-ProcessMitigation -Name OrbitConvert.exe -Disable UserShadowStack
+Set-ProcessMitigation -Name orbitconvert-cli.exe -Disable UserShadowStack
 ```
 
-Haz lo mismo con el nombre de archivo del instalador (p. ej. `Filee-<version>-win-Setup.exe`), o usa el ZIP portátil, que solo necesita estas dos líneas.
+Haz lo mismo con el nombre de archivo del instalador (p. ej. `OrbitConvert-<version>-win-Setup.exe`), o usa el ZIP portátil, que solo necesita estas dos líneas.
 Para deshacerlo, quita esas entradas en Seguridad de Windows → Control de aplicaciones y navegador → Configuración de protección contra vulnerabilidades → Configuración de programas.
 
 ## Funciones
@@ -113,7 +113,7 @@ Para deshacerlo, quita esas entradas en Seguridad de Windows → Control de apli
 - **Un menú circular junto al cursor**: mantén pulsada una tecla, arrastra los archivos y suéltalos sobre un formato.
   Solo aparecen los formatos que encajan con esos archivos.
 - **Directamente desde el navegador**: arrastra igual una imagen, un enlace a un archivo o una descarga desde Chrome, Edge, Firefox o Safari.
-  - Filee lo guarda en tu carpeta Descargas (o conserva solo el archivo convertido) y lo convierte.
+  - OrbitConvert lo guarda en tu carpeta Descargas (o conserva solo el archivo convertido) y lo convierte.
   - Los enlaces se descargan sin la sesión iniciada en tu navegador.
 - **Un menú circular por tipo de archivo**, que ordenas arrastrando y soltando, con ajustes preestablecidos de:
   - calidad, tamaño, DPI
@@ -127,7 +127,7 @@ Para deshacerlo, quita esas entradas en Seguridad de Windows → Control de apli
   Las conversiones de varios pasos (HWP → HWPX → DOCX) se resuelven solas.
 - **Carpetas supervisadas** que convierten cada archivo que llega a ellas.
 - **Conversiones recientes** en Inicio, cada una con su miniatura: abre el resultado o ábrelo con otra aplicación.
-- **Otras formas de usarlo**: el menú contextual, un atajo de teclado, la zona de suelta y el [comando `filee`](#línea-de-comandos).
+- **Otras formas de usarlo**: el menú contextual, un atajo de teclado, la zona de suelta y el [comando `orbitconvert`](#línea-de-comandos).
 - Temas claro y oscuro con tu propio color de acento y la opacidad del menú circular, en English, Español, 日本語, 한국어, 简体中文, 繁體中文, Polski, हिन्दी, Русский, العربية (de derecha a izquierda), Português (Brasil), Français, नेपाली, ไทย, Türkçe, Português (Portugal) y Deutsch.
 
 ## Capturas de pantalla
@@ -167,71 +167,70 @@ Para deshacerlo, quita esas entradas en Seguridad de Windows → Control de apli
 | **Datos geoespaciales vectoriales**: Shapefile, GeoJSON, KML, KMZ, GPX<br>CSV con coordenadas;<br>Garmin FIT solo lectura | entre sí y a CSV / XLSX / JSON;<br>los datos proyectados (UTM, Web Mercator, Lambert, Albers) salen como longitud / latitud WGS 84 |
 
 Los formatos sin marca funcionan nada más instalar, sin Office, Hancom Office ni LibreOffice.
-Los marcados necesitan un motor opcional, que solo se descarga cuando hace falta: ¹ Ghostscript, ² LibreOffice, ³ Pandoc, ⁴ calibre, ⁵ FFmpeg ([detalles](docs/ENGINES.md)).
+Los marcados necesitan un motor opcional, que solo se descarga cuando hace falta: ¹ Ghostscript, ² LibreOffice, ³ Pandoc, ⁴ calibre, ⁵ FFmpeg.
 
 ## Línea de comandos
 
-El comando `filee` usa los mismos motores y ajustes preestablecidos que la aplicación (lo añade el instalador o `install.sh`).
+El comando `orbitconvert` usa los mismos motores y ajustes preestablecidos que la aplicación (lo añade el instalador o `install.sh`).
 
 ```
-filee convert photo.heic --to jpg
-filee convert *.png --to webp --quality 80 -o converted
-filee watch D:\Inbox --to pdf --move-originals
+orbitconvert convert photo.heic --to jpg
+orbitconvert convert *.png --to webp --quality 80 -o converted
+orbitconvert watch D:\Inbox --to pdf --move-originals
 ```
 
-Todos los comandos y opciones: [filee.sh/es/cli](https://filee.sh/es/cli/) o `filee help`.
+Todos los comandos y opciones: [https://github.com/Jayant8-crypto/Donuts-Converter/releases/es/cli](https://github.com/Jayant8-crypto/Donuts-Converter/releases/es/cli/) o `orbitconvert help`.
 
 ## Desarrollo
 
 Compila con el SDK de .NET 10 en Windows, macOS o Linux:
 
 ```bash
-git clone https://github.com/KnifeLemon/Filee.git
-cd Filee
+git clone https://github.com/Jayant8-crypto/Donuts-Converter.git
+cd OrbitConvert
 pwsh build/fetch-engines.ps1 -Only rhwp,pandoc   # optional engines
-dotnet run --project src/Filee.App
+dotnet run --project src/OrbitConvert.App
 dotnet test
 ```
 
-[Arquitectura](docs/ARCHITECTURE.md) · [Motores](docs/ENGINES.md) · [Añadir un conversor](docs/ADDING-A-CONVERTER.md) · [Añadir un idioma](docs/ADDING-A-LANGUAGE.md) · [Cómo contribuir](CONTRIBUTING.md)
 
 Las pull requests son bienvenidas.
-Si Filee te ahorra unos cuantos clics, una ⭐ ayuda a que otras personas lo encuentren.
+Si OrbitConvert te ahorra unos cuantos clics, una ⭐ ayuda a que otras personas lo encuentren.
 
 ## Política de firma de código
 
-Filee lo desarrolla y publica **Myeonggu Kim** ([KnifeLemon](https://github.com/KnifeLemon)).
+OrbitConvert lo desarrolla y publica **Myeonggu Kim** ([Jayant8-crypto](https://github.com/Jayant8-crypto)).
 
 - Las versiones para Windows se firman con un certificado de firma de código para código abierto de [Certum](https://www.certum.eu/) emitido a nombre de Myeonggu Kim.
   - Las versiones hasta la 2.0.0 no están firmadas.
 
 La política completa y la política de privacidad están en el [README en inglés](README.md#code-signing-policy).
-Filee no sube tus archivos ni envía datos de uso.
+OrbitConvert no sube tus archivos ni envía datos de uso.
 
 ## Patrocinar
 
-Filee es gratis y lo seguirá siendo.
-Si quieres apoyarlo, elige la forma que mejor te venga ([Fairy](https://fairy.hada.io/@filee) acepta tarjetas coreanas y pagos rápidos).
+OrbitConvert es gratis y lo seguirá siendo.
+Si quieres apoyarlo, elige la forma que mejor te venga ([Fairy](https://fairy.hada.io/@orbitconvert) acepta tarjetas coreanas y pagos rápidos).
 
 **Tu nombre o tu logo aquí.**
-Quienes apoyan cada mes aparecen aquí con su nombre, y los patrocinadores tienen su logo aquí y en la página Acerca de de Filee.
+Quienes apoyan cada mes aparecen aquí con su nombre, y los patrocinadores tienen su logo aquí y en la página Acerca de de OrbitConvert.
 Si apoyas con un pago único, también puedes pedir que te incluyamos.
 
-<!-- sponsors: src/Filee.App/Assets/Sponsors/sponsors.json -->
+<!-- sponsors: src/OrbitConvert.App/Assets/Sponsors/sponsors.json -->
 
 <p align="center">
-  <a href="https://github.com/sponsors/KnifeLemon"><img src="https://img.shields.io/badge/GitHub%20Sponsors-EA4AAA?style=for-the-badge&logo=githubsponsors&logoColor=white" alt="GitHub Sponsors"></a>
-  <a href="https://patreon.com/KnifeLemon"><img src="https://img.shields.io/badge/Patreon-000000?style=for-the-badge&logo=patreon&logoColor=white" alt="Patreon"></a>
+  <a href="https://github.com/sponsors/Jayant8-crypto"><img src="https://img.shields.io/badge/GitHub%20Sponsors-EA4AAA?style=for-the-badge&logo=githubsponsors&logoColor=white" alt="GitHub Sponsors"></a>
+  <a href="https://patreon.com/Jayant8-crypto"><img src="https://img.shields.io/badge/Patreon-000000?style=for-the-badge&logo=patreon&logoColor=white" alt="Patreon"></a>
   <a href="https://ko-fi.com/knifelemon"><img src="https://img.shields.io/badge/Ko--fi-FF6433?style=for-the-badge&logo=kofi&logoColor=white" alt="Ko-fi"></a>
   <a href="https://paypal.me/knifelemon"><img src="https://img.shields.io/badge/PayPal-002991?style=for-the-badge&logo=paypal&logoColor=white" alt="PayPal"></a>
-  <a href="https://fairy.hada.io/@filee"><img src="https://img.shields.io/badge/Fairy-2E9E6B?style=for-the-badge" alt="Fairy"></a>
+  <a href="https://fairy.hada.io/@orbitconvert"><img src="https://img.shields.io/badge/Fairy-2E9E6B?style=for-the-badge" alt="Fairy"></a>
 </p>
 
 ## Licencia
 
-MIT, © 2026 Myeonggu Kim (KnifeLemon) y colaboradores de Filee.
+MIT, © 2026 Myeonggu Kim (Jayant8-crypto) y colaboradores de OrbitConvert.
 Los componentes de terceros incluidos mantienen sus propias licencias, recogidas en [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md).
 
 <p align="center">
-  <a href="https://star-history.com/#KnifeLemon/Filee&Date"><img src="https://api.star-history.com/svg?repos=KnifeLemon/Filee&type=Date" alt="Star history" width="600"></a>
+  <a href="https://star-history.com/#Jayant8-crypto/OrbitConvert&Date"><img src="https://api.star-history.com/svg?repos=Jayant8-crypto/OrbitConvert&type=Date" alt="Star history" width="600"></a>
 </p>

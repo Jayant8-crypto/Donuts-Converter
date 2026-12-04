@@ -15,13 +15,13 @@
     <NoWarn>$(NoWarn);CS1591;CS1573</NoWarn>
 
     <Version>2.1.0</Version>
-    <Product>Filee</Product>
-    <Authors>Filee contributors</Authors>
-    <Copyright>Copyright (c) Filee contributors</Copyright>
+    <Product>OrbitConvert</Product>
+    <Authors>OrbitConvert contributors</Authors>
+    <Copyright>Copyright (c) OrbitConvert contributors</Copyright>
 
     <!-- Single source of truth for the GitHub repository (used by the updater and the About page). -->
-    <FileeRepositoryUrl>https://github.com/KnifeLemon/Filee</FileeRepositoryUrl>
-    <RepositoryUrl>$(FileeRepositoryUrl)</RepositoryUrl>
+    <OrbitConvertRepositoryUrl>https://github.com/Jayant8-crypto/Donuts-Converter</OrbitConvertRepositoryUrl>
+    <RepositoryUrl>$(OrbitConvertRepositoryUrl)</RepositoryUrl>
   </PropertyGroup>
 
   <!-- Libraries their makers sign: ReadyToRun recompiles an assembly and drops its Authenticode signature, so these

@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://filee.sh"><img src="docs/media/banner-en.jpg" alt="Filee：ドラッグ。ドロップ。変換完了。" width="100%"></a>
+  <a href="https://github.com/Jayant8-crypto/Donuts-Converter/releases"><img src="docs/media/banner-en.jpg" alt="OrbitConvert：ドラッグ。ドロップ。変換完了。" width="100%"></a>
 </p>
 
 <p align="center">
@@ -8,18 +8,18 @@
 </p>
 
 <p align="center">
-  <a href="https://filee.sh"><b>ウェブサイト</b></a> ·
-  <a href="https://github.com/KnifeLemon/Filee/releases/latest"><b>ダウンロード</b></a> ·
-  <a href="https://www.linkedin.com/company/filee-sh/"><b>LinkedIn</b></a> ·
+  <a href="https://github.com/Jayant8-crypto/Donuts-Converter/releases"><b>ウェブサイト</b></a> ·
+  <a href="https://github.com/Jayant8-crypto/Donuts-Converter/releases/latest"><b>ダウンロード</b></a> ·
+  <a href="https://www.linkedin.com/company/orbitconvert-sh/"><b>LinkedIn</b></a> ·
   <a href="#インストール">インストール</a> ·
   <a href="#コマンドライン">コマンドライン</a> ·
   <a href="#開発">開発</a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/KnifeLemon/Filee/actions/workflows/ci.yml"><img src="https://github.com/KnifeLemon/Filee/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
-  <a href="https://github.com/KnifeLemon/Filee/releases/latest"><img src="https://img.shields.io/github/v/release/KnifeLemon/Filee?color=7F77DD&label=release" alt="最新リリース"></a>
-  <a href="https://github.com/KnifeLemon/Filee/releases"><img src="https://img.shields.io/github/downloads/KnifeLemon/Filee/total?color=1D9E75" alt="ダウンロード数"></a>
+  <a href="https://github.com/Jayant8-crypto/Donuts-Converter/actions/workflows/ci.yml"><img src="https://github.com/Jayant8-crypto/Donuts-Converter/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
+  <a href="https://github.com/Jayant8-crypto/Donuts-Converter/releases/latest"><img src="https://img.shields.io/github/v/release/Jayant8-crypto/OrbitConvert?color=7F77DD&label=release" alt="最新リリース"></a>
+  <a href="https://github.com/Jayant8-crypto/Donuts-Converter/releases"><img src="https://img.shields.io/github/downloads/Jayant8-crypto/OrbitConvert/total?color=1D9E75" alt="ダウンロード数"></a>
   <img src="https://img.shields.io/badge/Windows-10%20%7C%2011-3C3489" alt="Windows 10 | 11">
   <img src="https://img.shields.io/badge/Linux-x64%20%7C%20ARM64-3C3489" alt="Linux x64 | ARM64">
   <img src="https://img.shields.io/badge/macOS-preview-534AB7" alt="macOS プレビュー版">
@@ -27,8 +27,8 @@
 </p>
 
 <p align="center">
-  <a href="https://trendshift.io/repositories/276987"><img src="https://trendshift.io/api/badge/trendshift/repositories/276987/weekly?language=C%23&v=2" alt="Filee: #1 C# repository of the week on Trendshift" width="250" height="55"></a>
-  <a href="https://trendshift.io/repositories/276987"><img src="https://trendshift.io/api/badge/trendshift/repositories/276987/daily?language=C%23&v=2" alt="Filee: #1 C# repository of the day on Trendshift" width="250" height="55"></a>
+  <a href="https://trendshift.io/repositories/276987"><img src="https://trendshift.io/api/badge/trendshift/repositories/276987/weekly?language=C%23&v=2" alt="OrbitConvert: #1 C# repository of the week on Trendshift" width="250" height="55"></a>
+  <a href="https://trendshift.io/repositories/276987"><img src="https://trendshift.io/api/badge/trendshift/repositories/276987/daily?language=C%23&v=2" alt="OrbitConvert: #1 C# repository of the day on Trendshift" width="250" height="55"></a>
 </p>
 
 <p align="center">
@@ -62,7 +62,7 @@
     <td width="33%" valign="top">
       <b>すべて手元のPCで完結</b><br>
       何もアップロードしません。
-      Fileeはオフラインで動作し、変換結果を元のファイルと同じ場所に保存します。
+      OrbitConvertはオフラインで動作し、変換結果を元のファイルと同じ場所に保存します。
     </td>
   </tr>
 </table>
@@ -70,42 +70,42 @@
 ## 動作の様子
 
 <p align="center">
-  <a href="https://filee.sh"><img src="docs/media/demo-en.webp" alt="Ctrlを押しながらtrip.jpgをドラッグすると、カーソル位置に形式のドーナツメニューが開き、PNGにドロップすると進行状況のリングが一周してtrip.pngができあがる" width="820"></a><br>
-  <sub>27秒の動画とインタラクティブなデモは<a href="https://filee.sh">filee.sh</a>で</sub>
+  <a href="https://github.com/Jayant8-crypto/Donuts-Converter/releases"><img src="docs/media/demo-en.webp" alt="Ctrlを押しながらtrip.jpgをドラッグすると、カーソル位置に形式のドーナツメニューが開き、PNGにドロップすると進行状況のリングが一周してtrip.pngができあがる" width="820"></a><br>
+  <sub>27秒の動画とインタラクティブなデモは<a href="https://github.com/Jayant8-crypto/Donuts-Converter/releases">https://github.com/Jayant8-crypto/Donuts-Converter/releases</a>で</sub>
 </p>
 
 ## インストール
 
-[Releases](https://github.com/KnifeLemon/Filee/releases/latest)からダウンロードしてください。
+[Releases](https://github.com/Jayant8-crypto/Donuts-Converter/releases/latest)からダウンロードしてください。
 
-- **Windows 10/11**：`Filee-<version>-win-Setup.exe`を実行するか、`win-Portable.zip`を展開して`Filee.exe`を実行します。
-  - セットアップはFilee独自のインストーラーで、Fileeと同じ言語で表示され、PCにほかのソフトは必要ありません。
-  - エクスプローラーのメニュー、サインイン時の起動、`filee`コマンド、追加の変換エンジンを選べます。
+- **Windows 10/11**：`OrbitConvert-<version>-win-Setup.exe`を実行するか、`win-Portable.zip`を展開して`OrbitConvert.exe`を実行します。
+  - セットアップはOrbitConvert独自のインストーラーで、OrbitConvertと同じ言語で表示され、PCにほかのソフトは必要ありません。
+  - エクスプローラーのメニュー、サインイン時の起動、`orbitconvert`コマンド、追加の変換エンジンを選べます。
   - サイレントインストールにはInno Setupと同じスイッチ（`/VERYSILENT /SUPPRESSMSGBOXES`）が使えます。
 - **macOS 13以降**（プレビュー版）：`osx-arm64`または`osx-x64`のパッケージを展開し、`./install.sh`を実行します。
-  - または`.dmg`を開いてFileeを「アプリケーション」へドラッグします（`filee`コマンドは`install.sh`で追加されます）。
+  - または`.dmg`を開いてOrbitConvertを「アプリケーション」へドラッグします（`orbitconvert`コマンドは`install.sh`で追加されます）。
   - まだ公証を受けていないため、初回起動時は「システム設定」→「プライバシーとセキュリティ」→「**このまま開く**」で許可してください。
 - **Linux x64/ARM64**（Ubuntu 22.04以降）：パッケージを展開して`./install.sh`を実行します（root権限は不要、Python 3が必要）。
   - ドラッグ操作にはX11が必要です。
     Waylandでは、ドロップ領域とファイルマネージャーの右クリックメニューを使ってください。
 
-新しいバージョンが出るとメニューでお知らせし、設定とエンジンはそのままでFilee自身が更新します。
+新しいバージョンが出るとメニューでお知らせし、設定とエンジンはそのままでOrbitConvert自身が更新します。
 更新後は、新機能を数枚のスライドで紹介します。
 
-**Windows：Fileeが起動しない（ウィンドウもエラーも出ない）場合**
+**Windows：OrbitConvertが起動しない（ウィンドウもエラーも出ない）場合**
 長い間更新していないWindows 10を、ハードウェア強制スタック保護（CET）に対応したプロセッサーのPCで使っていると起こります。
-Windowsはこの保護を有効にしますが、.NETに必要な機能が欠けているため、Fileeとセットアップがすぐに終了します。
+Windowsはこの保護を有効にしますが、.NETに必要な機能が欠けているため、OrbitConvertとセットアップがすぐに終了します。
 
 - **推奨**：Windows Updateで利用できる更新プログラム（最新の累積更新プログラム）をインストールしてください。
-- **更新できない場合**：Fileeだけこの保護をオフにすると、たいていは起動します。
+- **更新できない場合**：OrbitConvertだけこの保護をオフにすると、たいていは起動します。
   管理者として開いたPowerShellで次を実行します。
 
 ```powershell
-Set-ProcessMitigation -Name Filee.exe -Disable UserShadowStack
-Set-ProcessMitigation -Name filee-cli.exe -Disable UserShadowStack
+Set-ProcessMitigation -Name OrbitConvert.exe -Disable UserShadowStack
+Set-ProcessMitigation -Name orbitconvert-cli.exe -Disable UserShadowStack
 ```
 
-セットアップも、そのファイル名（例：`Filee-<version>-win-Setup.exe`）で同じように実行してください。
+セットアップも、そのファイル名（例：`OrbitConvert-<version>-win-Setup.exe`）で同じように実行してください。
 ポータブル版のZIPなら上の2行だけで済みます。
 元に戻すには、「Windows セキュリティ」→「アプリとブラウザー コントロール」→「Exploit Protection の設定」→「プログラム設定」で該当する項目を削除します。
 
@@ -114,7 +114,7 @@ Set-ProcessMitigation -Name filee-cli.exe -Disable UserShadowStack
 - **カーソル位置にドーナツメニュー**：キーを押しながらファイルをドラッグし、形式の上にドロップするだけ。
   ファイルに合う形式だけが表示されます。
 - **ブラウザーから直接**：Chrome、Edge、Firefox、Safariから画像、ファイルへのリンク、ダウンロードも同じようにドラッグできます。
-  - Fileeはダウンロードフォルダーに保存して（変換後のファイルだけを残すこともできます）変換します。
+  - OrbitConvertはダウンロードフォルダーに保存して（変換後のファイルだけを残すこともできます）変換します。
   - リンクはブラウザーのログイン情報を使わずにダウンロードします。
 - **ファイルの種類ごとのドーナツメニュー**はドラッグ＆ドロップで並べ替えられ、次の項目をプリセットで設定できます：
   - 品質、サイズ、DPI
@@ -128,7 +128,7 @@ Set-ProcessMitigation -Name filee-cli.exe -Disable UserShadowStack
   複数の手順が必要な変換（HWP → HWPX → DOCX）も、経路を自動で見つけます。
 - **監視フォルダー**に入ったファイルを、すべて自動で変換します。
 - **最近の変換**はホームにサムネイル付きで表示され、変換結果を開いたり、別のアプリで開いたりできます。
-- **ほかの使い方**：右クリックメニュー、キーボードショートカット、ドロップ領域、[`filee`コマンド](#コマンドライン)。
+- **ほかの使い方**：右クリックメニュー、キーボードショートカット、ドロップ領域、[`orbitconvert`コマンド](#コマンドライン)。
 - ライトテーマとダークテーマ。
   アクセントカラーとドーナツメニューの不透明度も選べます。
   English、Español、日本語、한국어、简体中文、繁體中文、Polski、हिन्दी、Русский、العربية（右から左へ表示）、Português (Brasil)、Français、नेपाली、ไทย、Türkçe、Português (Portugal)、Deutschに対応。
@@ -170,72 +170,71 @@ Set-ProcessMitigation -Name filee-cli.exe -Disable UserShadowStack
 | **地理空間ベクターデータ**：Shapefile、GeoJSON、KML、KMZ、GPX<br>座標付きのCSV。<br>Garmin FITは読み込みのみ | 相互変換、CSV/XLSX/JSON。<br>投影座標系（UTM、Webメルカトル、ランベルト、アルベルス）のデータはWGS 84の経度/緯度で出力 |
 
 印のない形式は、Office、Hancom Office、LibreOfficeなしですぐに使えます。
-印のある形式には追加の変換エンジンが必要で、必要なときにだけダウンロードされます：¹ Ghostscript、² LibreOffice、³ Pandoc、⁴ calibre、⁵ FFmpeg（[詳細](docs/ENGINES.md)）。
+印のある形式には追加の変換エンジンが必要で、必要なときにだけダウンロードされます：¹ Ghostscript、² LibreOffice、³ Pandoc、⁴ calibre、⁵ FFmpeg。
 
 ## コマンドライン
 
-`filee`コマンドは、アプリと同じエンジンとプリセットを使います（セットアップまたは`install.sh`で追加されます）。
+`orbitconvert`コマンドは、アプリと同じエンジンとプリセットを使います（セットアップまたは`install.sh`で追加されます）。
 
 ```
-filee convert photo.heic --to jpg
-filee convert *.png --to webp --quality 80 -o converted
-filee watch D:\Inbox --to pdf --move-originals
+orbitconvert convert photo.heic --to jpg
+orbitconvert convert *.png --to webp --quality 80 -o converted
+orbitconvert watch D:\Inbox --to pdf --move-originals
 ```
 
-すべてのコマンドとオプションは、[filee.sh/cli](https://filee.sh/cli/)または`filee help`で確認できます。
+すべてのコマンドとオプションは、[https://github.com/Jayant8-crypto/Donuts-Converter/releases/cli](https://github.com/Jayant8-crypto/Donuts-Converter/releases/cli/)または`orbitconvert help`で確認できます。
 
 ## 開発
 
 Windows、macOS、Linuxで、.NET 10 SDKを使ってビルドします。
 
 ```bash
-git clone https://github.com/KnifeLemon/Filee.git
-cd Filee
+git clone https://github.com/Jayant8-crypto/Donuts-Converter.git
+cd OrbitConvert
 pwsh build/fetch-engines.ps1 -Only rhwp,pandoc   # optional engines
-dotnet run --project src/Filee.App
+dotnet run --project src/OrbitConvert.App
 dotnet test
 ```
 
-[アーキテクチャ](docs/ARCHITECTURE.md) · [エンジン](docs/ENGINES.md) · [コンバーターの追加](docs/ADDING-A-CONVERTER.md) · [言語の追加](docs/ADDING-A-LANGUAGE.md) · [コントリビューション](CONTRIBUTING.md)
 
 プルリクエスト歓迎です。
-Fileeで手間が省けたら、⭐をつけていただけると、ほかの人がFileeを見つけやすくなります。
+OrbitConvertで手間が省けたら、⭐をつけていただけると、ほかの人がOrbitConvertを見つけやすくなります。
 
 ## コード署名ポリシー
 
-Fileeは**Myeonggu Kim**（[KnifeLemon](https://github.com/KnifeLemon)）が開発・公開しています。
+OrbitConvertは**Myeonggu Kim**（[Jayant8-crypto](https://github.com/Jayant8-crypto)）が開発・公開しています。
 
 - Windows版のリリースには、Myeonggu Kim名義で発行された[Certum](https://www.certum.eu/)のオープンソース向けコード署名証明書で署名しています。
   - 2.0.0までのリリースは署名されていません。
 
 ポリシーの詳細とプライバシーポリシーは[英語版README](README.md#code-signing-policy)をご覧ください。
-Fileeはファイルをアップロードせず、利用データも送信しません。
+OrbitConvertはファイルをアップロードせず、利用データも送信しません。
 
 ## 支援
 
-Fileeは無料で、これからも無料です。
-応援していただける場合は、ご都合のよい方法をお選びください（[Fairy](https://fairy.hada.io/@filee)は韓国のカードと簡単決済に対応しています）。
+OrbitConvertは無料で、これからも無料です。
+応援していただける場合は、ご都合のよい方法をお選びください（[Fairy](https://fairy.hada.io/@orbitconvert)は韓国のカードと簡単決済に対応しています）。
 
 **ここにあなたのお名前やロゴを。**
-毎月支援してくださる方はここにお名前を、スポンサーの方はこことFileeの「Fileeについて」ページにロゴを掲載します。
+毎月支援してくださる方はここにお名前を、スポンサーの方はこことOrbitConvertの「OrbitConvertについて」ページにロゴを掲載します。
 一度だけ支援してくださった方も、ご希望があれば掲載します。
 
-<!-- sponsors: src/Filee.App/Assets/Sponsors/sponsors.json -->
+<!-- sponsors: src/OrbitConvert.App/Assets/Sponsors/sponsors.json -->
 
 <p align="center">
-  <a href="https://github.com/sponsors/KnifeLemon"><img src="https://img.shields.io/badge/GitHub%20Sponsors-EA4AAA?style=for-the-badge&logo=githubsponsors&logoColor=white" alt="GitHub Sponsors"></a>
-  <a href="https://patreon.com/KnifeLemon"><img src="https://img.shields.io/badge/Patreon-000000?style=for-the-badge&logo=patreon&logoColor=white" alt="Patreon"></a>
+  <a href="https://github.com/sponsors/Jayant8-crypto"><img src="https://img.shields.io/badge/GitHub%20Sponsors-EA4AAA?style=for-the-badge&logo=githubsponsors&logoColor=white" alt="GitHub Sponsors"></a>
+  <a href="https://patreon.com/Jayant8-crypto"><img src="https://img.shields.io/badge/Patreon-000000?style=for-the-badge&logo=patreon&logoColor=white" alt="Patreon"></a>
   <a href="https://ko-fi.com/knifelemon"><img src="https://img.shields.io/badge/Ko--fi-FF6433?style=for-the-badge&logo=kofi&logoColor=white" alt="Ko-fi"></a>
   <a href="https://paypal.me/knifelemon"><img src="https://img.shields.io/badge/PayPal-002991?style=for-the-badge&logo=paypal&logoColor=white" alt="PayPal"></a>
-  <a href="https://fairy.hada.io/@filee"><img src="https://img.shields.io/badge/Fairy-2E9E6B?style=for-the-badge" alt="Fairy"></a>
+  <a href="https://fairy.hada.io/@orbitconvert"><img src="https://img.shields.io/badge/Fairy-2E9E6B?style=for-the-badge" alt="Fairy"></a>
 </p>
 
 ## ライセンス
 
-MIT、© 2026 Myeonggu Kim (KnifeLemon) およびFileeのコントリビューター。
+MIT、© 2026 Myeonggu Kim (Jayant8-crypto) およびOrbitConvertのコントリビューター。
 同梱のサードパーティ製コンポーネントはそれぞれのライセンスに従います。
 一覧は[THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md)にあります。
 
 <p align="center">
-  <a href="https://star-history.com/#KnifeLemon/Filee&Date"><img src="https://api.star-history.com/svg?repos=KnifeLemon/Filee&type=Date" alt="Star history" width="600"></a>
+  <a href="https://star-history.com/#Jayant8-crypto/OrbitConvert&Date"><img src="https://api.star-history.com/svg?repos=Jayant8-crypto/OrbitConvert&type=Date" alt="Star history" width="600"></a>
 </p>

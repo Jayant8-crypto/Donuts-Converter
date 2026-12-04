@@ -1,0 +1,33 @@
+<!--
+  OrbitConvert.Cli: the "orbitconvert" command line. Converts files and watches folders without the tray app, with the same
+  engines, presets and settings. Published next to OrbitConvert.exe as orbitconvert-cli.exe (one runtime for both); the installer
+  puts a "orbitconvert" shim on PATH (cli\orbitconvert.cmd).
+-->
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <AssemblyName>orbitconvert-cli</AssemblyName>
+    <RootNamespace>OrbitConvert.Cli</RootNamespace>
+    <ApplicationIcon>..\OrbitConvert.App\Assets\Icons\orbitconvert.ico</ApplicationIcon>
+    <!-- The Recycle Bin is IFileOperation, a COM interface (OrbitConvert.Platform.Windows). -->
+    <BuiltInComInteropSupport>true</BuiltInComInteropSupport>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\OrbitConvert.Core\OrbitConvert.Core.csproj" />
+    <ProjectReference Include="..\OrbitConvert.Engines\OrbitConvert.Engines.csproj" />
+    <!-- "Replace the original" moves originals to the Recycle Bin / Trash (MoveToTrash), as the app does. -->
+    <ProjectReference Include="..\OrbitConvert.Platform.Windows\OrbitConvert.Platform.Windows.csproj" />
+    <ProjectReference Include="..\OrbitConvert.Platform.Linux\OrbitConvert.Platform.Linux.csproj" />
+    <ProjectReference Include="..\OrbitConvert.Platform.MacOS\OrbitConvert.Platform.MacOS.csproj" />
+  </ItemGroup>
+
+  <!-- Error messages and built-in preset names, in English (the app's translation file). -->
+  <ItemGroup>
+    <EmbeddedResource Include="..\OrbitConvert.App\Assets\i18n\en.json" LogicalName="OrbitConvert.Cli.en.json" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <InternalsVisibleTo Include="OrbitConvert.Cli.Tests" />
+  </ItemGroup>
+</Project>

@@ -148,19 +148,19 @@ jobs:
         uses: actions/cache@v5
         with:
           path: build/.cache/portable-downloads
-          key: portable-engines-${{ matrix.rid }}-${{ hashFiles('src/Filee.Engines/Infrastructure/engines.json') }}
+          key: portable-engines-${{ matrix.rid }}-${{ hashFiles('src/OrbitConvert.Engines/Infrastructure/engines.json') }}
 
       - name: Build and test native projects
         run: |
           ./build/fetch-portable-engines.ps1 -Runtime '${{ matrix.rid }}' -Destination engines
-          dotnet build Filee.slnx -c Release
+          dotnet build OrbitConvert.slnx -c Release
           if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
-          $projects = @('Filee.Core.Tests', 'Filee.Platform.Tests', 'Filee.Engines.Tests', 'Filee.Cli.Tests', 'Filee.App.Tests')
+          $projects = @('OrbitConvert.Core.Tests', 'OrbitConvert.Platform.Tests', 'OrbitConvert.Engines.Tests', 'OrbitConvert.Cli.Tests', 'OrbitConvert.App.Tests')
           foreach ($project in $projects) {
             $testArguments = @('test', "tests/$project/$project.csproj", '--no-build', '-c', 'Release', '--logger', 'trx', '--results-directory', "TestResults/${{ matrix.rid }}",
-              '--filter', 'FullyQualifiedName!=Filee.App.Tests.ExplorerMenuTests.Every_native_import_exists_in_the_dll_it_names&FullyQualifiedName!=Filee.App.Tests.ExplorerMenuTests.Reading_the_registered_package_never_throws')
+              '--filter', 'FullyQualifiedName!=OrbitConvert.App.Tests.ExplorerMenuTests.Every_native_import_exists_in_the_dll_it_names&FullyQualifiedName!=OrbitConvert.App.Tests.ExplorerMenuTests.Reading_the_registered_package_never_throws')
             # As on Windows, capture the running UI test and a dump if it stalls. A job timeout alone loses both.
-            if ($project -eq 'Filee.App.Tests') {
+            if ($project -eq 'OrbitConvert.App.Tests') {
               $testArguments += @('--blame-crash', '--blame-hang-timeout', '5m', '--logger', 'console;verbosity=normal')
             }
             if ($IsLinux) {
@@ -188,19 +188,19 @@ jobs:
       - name: Check glibc requirements
         if: runner.os == 'Linux'
         shell: bash
-        run: python3 build/check-elf-glibc.py --max 2.35 "$FILEE_SMOKE_PACKAGE"
+        run: python3 build/check-elf-glibc.py --max 2.35 "$ORBITCONVERT_SMOKE_PACKAGE"
 
       - name: Launch native desktop app
         shell: bash
         run: python3 build/smoke-launch-app.py
 
-      - name: Collect Filee logs
+      - name: Collect OrbitConvert logs
         if: always()
         shell: bash
         run: |
-          mkdir -p "$RUNNER_TEMP/filee-screens"
-          for logs in "$HOME/Library/Application Support/Filee/logs" "$HOME/.config/Filee/logs"; do
-            if [ -d "$logs" ]; then cp -R "$logs" "$RUNNER_TEMP/filee-screens/"; fi
+          mkdir -p "$RUNNER_TEMP/orbitconvert-screens"
+          for logs in "$HOME/Library/Application Support/OrbitConvert/logs" "$HOME/.config/OrbitConvert/logs"; do
+            if [ -d "$logs" ]; then cp -R "$logs" "$RUNNER_TEMP/orbitconvert-screens/"; fi
           done
 
       - name: Upload packages
@@ -220,9 +220,9 @@ jobs:
           name: unix-test-results-${{ matrix.rid }}
           path: |
             TestResults/${{ matrix.rid }}/
-            tests/Filee.App.Tests/bin/Release/net10.0/screenshots/
-            ${{ runner.temp }}/filee-startup.log
-            ${{ runner.temp }}/filee-screens/
+            tests/OrbitConvert.App.Tests/bin/Release/net10.0/screenshots/
+            ${{ runner.temp }}/orbitconvert-startup.log
+            ${{ runner.temp }}/orbitconvert-screens/
           if-no-files-found: ignore
 
   # The packages built above, unpacked and started on the oldest supported Ubuntu, with only the runtime libraries a
@@ -266,18 +266,18 @@ jobs:
 
       - name: Check glibc requirements
         shell: bash
-        run: python3 build/check-elf-glibc.py --max 2.35 "$FILEE_SMOKE_PACKAGE"
+        run: python3 build/check-elf-glibc.py --max 2.35 "$ORBITCONVERT_SMOKE_PACKAGE"
 
       - name: Launch native desktop app
         shell: bash
         run: python3 build/smoke-launch-app.py
 
-      - name: Collect Filee logs
+      - name: Collect OrbitConvert logs
         if: always()
         shell: bash
         run: |
-          mkdir -p "$RUNNER_TEMP/filee-screens"
-          if [ -d "$HOME/.config/Filee/logs" ]; then cp -R "$HOME/.config/Filee/logs" "$RUNNER_TEMP/filee-screens/"; fi
+          mkdir -p "$RUNNER_TEMP/orbitconvert-screens"
+          if [ -d "$HOME/.config/OrbitConvert/logs" ]; then cp -R "$HOME/.config/OrbitConvert/logs" "$RUNNER_TEMP/orbitconvert-screens/"; fi
 
       - name: Upload diagnostics
         if: always()
@@ -285,6 +285,6 @@ jobs:
         with:
           name: ubuntu-22-04-results-${{ matrix.rid }}
           path: |
-            ${{ runner.temp }}/filee-startup.log
-            ${{ runner.temp }}/filee-screens/
+            ${{ runner.temp }}/orbitconvert-startup.log
+            ${{ runner.temp }}/orbitconvert-screens/
           if-no-files-found: ignore
