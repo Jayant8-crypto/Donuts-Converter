@@ -30,3 +30,10 @@ Thumbs.db
 # Fonts are downloaded by build/fetch-fonts.ps1
 src/OrbitConvert.App/Assets/Fonts/*.ttf
 src/OrbitConvert.App/Assets/Fonts/*.otf
+
+# Local showcase media and video-rendering tools
+OrbitConvert_LinkedIn_*.gif
+OrbitConvert_LinkedIn_*.wav
+brag-output-*/
+tools/ffmpeg-*.zip
+tools/ffmpeg-essentials/
